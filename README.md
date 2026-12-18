@@ -554,3 +554,133 @@ This project demonstrates the Playfair Cipher decryption technique using Python.
 ## Author
 
 **Charan**
+
+
+
+# Data Encryption and Decryption Using DES in Python(Week-08)
+
+## Project Description
+
+This project implements Data Encryption Standard (DES) encryption and decryption using Python. DES is a symmetric-key encryption algorithm that uses the same secret key for both encryption and decryption.
+
+This program uses the PyCryptodome library to encrypt the message `Hello, DES!` using DES in CBC mode and then decrypts it to obtain the original message.
+
+## Objectives
+
+- To understand the DES encryption algorithm.
+- To perform data encryption using a secret key.
+- To perform decryption using the same key.
+- To understand CBC mode of operation.
+- To learn padding and unpadding techniques.
+- To understand symmetric-key cryptography.
+
+## Technologies Used
+
+- Python 3
+- PyCryptodome Library
+
+## Project Structure
+
+```text
+Data-Encryption/
+│
+├── data-encryption.py
+└── README.md
+```
+
+## Requirements
+
+- Python 3 installed on your system.
+- VS Code or any Python-supported editor.
+- PyCryptodome library.
+
+## Installation of PyCryptodome
+
+Install PyCryptodome using the following command:
+
+```bash
+python -m pip install pycryptodome
+```
+
+### Expected Installation Output
+
+```text
+Collecting pycryptodome
+Downloading pycryptodome-3.x.x...
+Installing collected packages: pycryptodome
+Successfully installed pycryptodome-3.x.x
+```
+
+*Note: The version number and installation messages may differ depending on the Python environment and installed package version.*
+
+### What Happens When We Install PyCryptodome?
+
+1. Python downloads the PyCryptodome package from PyPI.
+2. The package is installed into the Python environment.
+3. It provides cryptographic modules and functions for encryption and decryption.
+4. It allows us to import modules such as `Crypto.Cipher.DES` and `Crypto.Util.Padding`.
+5. It provides support for cryptographic algorithms such as AES, DES, RSA, and other security-related operations.
+6. After installation, we can use these modules in Python programs without writing the encryption algorithms from scratch.
+
+**Note:** Installing PyCryptodome does not automatically encrypt files or data. It only makes the cryptographic tools available for use in Python programs.
+
+## Program Description
+
+The program performs encryption and decryption using the DES algorithm.
+
+1. The `Crypto.Cipher.DES` module is used to perform DES encryption and decryption.
+2. The `pad()` function adds padding to make the data a multiple of the DES block size.
+3. The secret key `12345678` is used for encryption and decryption.
+4. CBC mode is used to encrypt the plaintext.
+5. The `encrypt()` function converts the original message into encrypted data.
+6. The `binascii.hexlify()` function converts encrypted data into hexadecimal format.
+7. The `decrypt()` function converts encrypted data back into the original message.
+8. The `unpad()` function removes the extra padding bytes.
+
+## How to Execute
+
+**Step 1:** Save the Python program as `data-encryption.py`.
+
+**Step 2:** Open the terminal in the project folder.
+
+**Step 3:** Install PyCryptodome:
+
+```bash
+python -m pip install pycryptodome
+```
+
+**Step 4:** Run the Python program:
+
+```bash
+python data-encryption.py
+```
+
+## Expected Program Output
+
+```text
+Encrypted: <hexadecimal encrypted data>
+Decrypted: Hello, DES!
+```
+
+The encrypted hexadecimal value changes each time because a new random Initialization Vector (IV) is generated.
+
+## Concepts Learned
+
+- Data Encryption Standard (DES)
+- Symmetric Key Cryptography
+- CBC Mode
+- Initialization Vector (IV)
+- Encryption and Decryption
+- Padding and Unpadding
+- Hexadecimal Conversion
+- Python Cryptography Library
+
+## Conclusion
+
+This project demonstrates how to encrypt and decrypt data using the DES algorithm in Python. It explains the use of a secret key, CBC mode, padding, and initialization vectors. The project also explains how installing PyCryptodome provides the required cryptographic tools for Python programming.
+
+**Note:** DES is an outdated and insecure encryption algorithm. This implementation is intended for educational purposes only and should not be used to protect sensitive information.
+
+## Author
+
+**Charan**

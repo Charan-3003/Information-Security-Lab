@@ -367,3 +367,95 @@ This project demonstrates the basic working of the Caesar Cipher encryption tech
 
 **Charan**
 
+
+
+# Hill Cipher Encryption Using Python(Week-06)
+
+## Project Description
+
+This project implements the Hill Cipher encryption technique using Python. The Hill Cipher is a classical encryption method that uses matrix multiplication to encrypt a message.
+
+This program uses a 3x3 key matrix and encrypts a three-letter plaintext message. The key is converted into numerical values, multiplied by the message vector, and the result is calculated modulo 26 to generate the ciphertext.
+
+## Objectives
+
+- To understand the Hill Cipher encryption technique.
+- To learn how matrix multiplication is used in cryptography.
+- To implement encryption using Python.
+- To understand character-to-number conversion using ASCII values.
+- To learn the use of functions, loops, and lists in Python.
+
+## Technologies Used
+
+- Python 3
+- Matrix Operations
+- Built-in Python functions: `ord()` and `chr()`
+
+## Project Structure
+
+```text
+Hill-Cipher/
+│
+├── hill-cipher.py
+└── README.md
+```
+
+## Requirements
+
+- Python 3 installed on your system.
+- VS Code or any Python-supported editor.
+- No external libraries are required.
+
+## Program Description
+
+The program uses a 3x3 key matrix to encrypt a three-character message.
+
+1. The `getKeyMatrix()` function converts the nine-character key into a 3x3 matrix.
+2. The message is converted into a numerical column vector.
+3. The `encrypt()` function multiplies the key matrix by the message vector.
+4. Each result is calculated modulo 26.
+5. The numerical values are converted back into letters to produce the ciphertext.
+
+## How to Execute
+
+Save the Python program as `hill-cipher.py`.
+
+Open the terminal in the project folder and execute:
+
+```bash
+python3 hill-cipher.py
+```
+
+## Sample Input
+
+```text
+Plaintext: ACT
+Key: GYBNQKURP
+```
+
+## Expected Output
+
+```text
+Ciphertext: POH
+```
+
+## Concepts Learned
+
+- Hill Cipher Encryption
+- Matrix Representation
+- Matrix Multiplication
+- Modulo 26 Operation
+- ASCII Value Conversion
+- Python Functions
+- Loops and Lists
+- Basic Cryptography
+
+## Conclusion
+
+This project demonstrates the working of the Hill Cipher encryption technique using Python. It explains how matrix multiplication and modulo operations can be used to convert plaintext into ciphertext. It helps in understanding the application of mathematical concepts in cryptography.
+
+**Note:** This is a basic educational implementation. It supports three-letter messages and a nine-character key. The key is not checked for invertibility because this program performs encryption only.
+
+## Author
+
+**Charan**

@@ -279,3 +279,91 @@ This project helps understand the basic concepts of Python socket programming an
 
 **Charan**
 
+
+
+# Caesar Cipher Encryption Using Python(Week-5)
+
+## Project Description
+
+This project implements the Caesar Cipher encryption technique using Python. Caesar Cipher is a simple encryption method in which each letter in the original message is shifted forward by a fixed number of positions in the alphabet.
+
+In this program, the shift value is 4. The program encrypts uppercase and lowercase English letters.
+
+## Objectives
+
+- To understand the Caesar Cipher encryption technique.
+- To implement text encryption using Python.
+- To learn how ASCII values are used to shift characters.
+- To understand Python functions, loops, and conditional statements.
+
+## Technologies Used
+
+- Python 3
+- Built-in Python functions: `ord()` and `chr()`
+
+## Requirements
+
+- Python 3 installed on the system.
+- VS Code or any Python-supported editor.
+- No external libraries are required.
+
+## Program Description
+
+The program defines an `encrypt()` function that accepts a text message and a shift value.
+
+It traverses each character in the input message and shifts it forward according to the given shift value. The `ord()` function converts characters into ASCII values, while the `chr()` function converts ASCII values back into characters.
+
+The modulo operator `% 26` ensures that the letters remain within the English alphabet.
+
+## How to Execute
+
+Save the Python program as `caesar.py`.
+
+Open the terminal and execute:
+
+```bash
+python3 caesar.py
+```
+
+## Expected Output
+
+```text
+Text  : ATTACKATONCE
+Shift : 4
+Cipher: EXXEGOEXSRGI
+```
+
+## Example
+
+- Original Text: ATTACKATONCE
+- Shift Value: 4
+- Encrypted Text: EXXEGOEXSRGI
+
+Each letter is shifted four positions forward in the English alphabet.
+
+For example:
+- A → E
+- T → X
+- C → G
+- K → O
+
+## Concepts Learned
+
+- Caesar Cipher Encryption
+- ASCII Values
+- Python Functions
+- For Loops
+- If-Else Conditions
+- String Handling
+- Modulo Operation
+
+## Conclusion
+
+This project demonstrates the basic working of the Caesar Cipher encryption technique using Python. It helps understand simple encryption methods and the fundamental programming concepts used in cryptography.
+
+**Note:** Caesar Cipher is an educational encryption technique and should not be used to protect sensitive information.
+
+## Author
+
+**Charan**
+

@@ -459,3 +459,98 @@ This project demonstrates the working of the Hill Cipher encryption technique us
 ## Author
 
 **Charan**
+
+
+
+# Playfair Cipher Decryption Using Python(Week-07)
+
+## Project Description
+
+This project implements the Playfair Cipher decryption technique using Python. The Playfair Cipher is a classical encryption technique that uses a 5x5 key matrix to encrypt and decrypt pairs of letters.
+
+This program uses the key `Monarchy` to generate the 5x5 key table and decrypts the given ciphertext `gatlmzclrqtx` into its original plaintext.
+
+The letters `i` and `j` share one position in the key table because the Playfair Cipher uses a 5x5 matrix for the 26-letter English alphabet.
+
+## Objectives
+
+- To understand the Playfair Cipher decryption technique.
+- To generate a 5x5 key matrix using a given key.
+- To decrypt ciphertext using pairs of letters.
+- To understand row, column, and rectangle rules.
+- To learn Python functions, loops, lists, and string handling.
+
+## Technologies Used
+
+- Python 3
+- Built-in Python string and character functions
+
+## Project Structure
+
+```text
+Playfair-Cipher/
+│
+├── playfair-cipher.py
+└── README.md
+```
+
+## Requirements
+
+- Python 3 installed on your system.
+- VS Code or any Python-supported editor.
+- No external libraries are required.
+
+## Program Description
+
+The program decrypts a message using the Playfair Cipher technique.
+
+1. The `toLowerCase()` function converts the key and ciphertext into lowercase.
+2. The `removeSpaces()` function removes spaces from the input.
+3. The `generateKeyTable()` function creates a 5x5 key matrix using the given key.
+4. The `search()` function finds the row and column positions of each pair of letters.
+5. The `mod5()` function performs modulo 5 calculations to keep positions within the matrix.
+6. The `decrypt()` function applies the Playfair Cipher decryption rules:
+   - Same row: Move one position to the left.
+   - Same column: Move one position upward.
+   - Rectangle: Exchange the columns of the two letters.
+7. The decrypted characters are combined to produce the plaintext.
+
+## How to Execute
+
+Save the Python program as `playfair-cipher.py`.
+
+Open the terminal in the project folder and execute:
+
+```bash
+python3 playfair-cipher.py
+```
+
+## Expected Output
+
+```text
+Key text: Monarchy
+Cipher text: gatlmzclrqtx
+Deciphered text: instruments
+```
+
+## Concepts Learned
+
+- Playfair Cipher Decryption
+- 5x5 Key Matrix Generation
+- Substitution Cipher
+- Row and Column Operations
+- Rectangle Rule
+- Modulo Operation
+- Python Functions
+- Loops and Lists
+- String Manipulation
+
+## Conclusion
+
+This project demonstrates the Playfair Cipher decryption technique using Python. It explains how a 5x5 key matrix and pairs of ciphertext letters are used to recover the plaintext. It helps understand classical cryptography and the use of matrix-based techniques in information security.
+
+**Note:** This is a basic educational implementation of classical cryptography and should not be used to protect sensitive information.
+
+## Author
+
+**Charan**
